@@ -1,9 +1,128 @@
 The Architecture of Stillness
 A Philosophical Meditation (Expanded Edition)
-By Walusimbi Leon (SGSS)
 
-Published under CC0 1.0 Universal (Public Domain).
-Free to read, share, narrate, and distribute.
+By
+Walusimbi Leon
+(SGSS — Spiritual Growth & Scientific Studies)
+
+================================================================================
+
+The Architecture of Stillness
+
+By
+Walusimbi Leon
+
+First Expanded Edition
+
+Copyright © 2026 Walusimbi Leon
+
+This work is licensed under the Creative Commons Attribution-NoDerivatives
+4.0 International License (CC BY-ND 4.0). You are free to copy and
+redistribute the material in any medium or format, for any purpose,
+including commercially, provided you give appropriate credit to the
+author, provide a link to the license, and do not distribute modified
+versions. To view a copy of this license, visit:
+https://creativecommons.org/licenses/by-nd/4.0/
+
+Published by Walusimbi Leon
+
+INDEPENDENT PHILOSOPHICAL WORK NOTICE
+This is an independent philosophical work. It is not authorized, sponsored, or
+endorsed by any organization, estate, tradition, or person mentioned in it.
+Historical thinkers and texts are referenced for educational and contemplative
+reflection only.
+
+TRADEMARKS
+All names and marks mentioned are the property of their respective
+owners and are used for identification only.
+
+THIRD-PARTY MATERIAL
+This license applies only to the author's original text. Quotations,
+images, and other third-party material remain under their own
+copyrights and terms.
+
+Author page: amazon.com/author/walusimbileon
+
+================================================================================
+
+TABLE OF CONTENTS
+
+FRONT MATTER
+- Copyright Page
+- Table of Contents
+- Preface: A Note on How This Book Was Written
+- A Note on This Book
+
+PART ONE — THE NATURE OF THINGS
+- Chapter 1 — The Inner Citadel
+- Chapter 2 — The River of Time
+- Chapter 3 — The View from Above
+- Chapter 4 — What Is Within Your Control
+- Chapter 5 — The Substance of Things
+
+PART TWO — THE ARCHITECTURE OF THE MIND
+- Chapter 6 — The Weight of Opinion
+- Chapter 7 — The Art of Attention
+- Chapter 8 — The Discipline of Desire
+- Chapter 9 — The Silence Between Thoughts
+- Chapter 10 — The Mirror of Self-Examination
+
+PART THREE — LIVING AMONG OTHERS
+- Chapter 11 — The Social Animal
+- Chapter 12 — The Gravity of Kindness
+- Chapter 13 — The Unreasonable Man
+
+PART FOUR — THE PRACTICE OF VIRTUE
+- Chapter 14 — The Only Real Possessions
+- Chapter 15 — The Architecture of Justice
+- Chapter 16 — The Courage of Stillness
+- Chapter 17 — The Temperance of Enough
+
+PART FIVE — DEATH AND TRANSCENDENCE
+- Chapter 18 — The Conversation with Death
+- Chapter 19 — The Seed and the Soil
+- Chapter 20 — The Dissolution
+- Chapter 21 — The Eternal Present
+
+PART SIX — THE ART OF LIVING
+- Chapter 22 — Amor Fati
+- Chapter 23 — The Architecture of Meaning
+- Chapter 24 — Stillness in Motion
+
+PART SEVEN — SILENCE IN THE DIGITAL AGE
+- Chapter 25 — The Noise We Carry
+- Chapter 26 — The Discipline of Solitude
+- Chapter 27 — The Rhythm of Slow Work
+- Chapter 28 — The Ecology of Rest
+
+PART EIGHT — THE LIVING SANCTUARY
+- Chapter 29 — Grief as an Architect
+- Chapter 30 — The Ethics of Presence
+- Chapter 31 — On Aging and Impermanence
+- Chapter 32 — The Unfinished Cathedral
+
+EPILOGUE — CARRYING THE QUIET HOME
+- Chapter 33 — A Letter to the Reader
+- Closing Meditation — The Practice Begins Now
+
+BACK MATTER
+- Glossary of Key Terms
+- Selected Bibliography & Philosophical Sources
+- About the Author
+- Also by Walusimbi Leon
+- Thank You for Reading
+
+================================================================================
+
+PREFACE: A NOTE ON HOW THIS BOOK WAS WRITTEN
+
+This book was written with the help of artificial intelligence. I used AI tools throughout the process, for brainstorming ideas, outlining, drafting passages, and editing, working alongside them the way a writer might work with an editor or a writing partner.
+
+The ideas, direction, and final decisions in these pages are mine. I chose what the book would be about, shaped its structure, and reviewed, rewrote, and approved every chapter before it reached you. Where the AI offered something that didn't fit, I changed it or left it out.
+
+I'm sharing this because I believe readers deserve to know how the books they read are made. AI is becoming part of how many creative works are produced, and I'd rather be open about it than leave you guessing. I hope what you find here is worth your time, however it came to be written.
+
+— Walusimbi Leon
 
 ================================================================================
 
@@ -23,7 +142,10 @@ Part One
 
 The Nature of Things
 
+
+
 ================================================================================
+
 PART ONE — THE NATURE OF THINGS
 ================================================================================
 
@@ -1321,3 +1443,67 @@ THE END
 
 SGSS — Spiritual Growth and Scientific Studies
 Founded by Walusimbi Leon
+
+================================================================================
+SELECTED BIBLIOGRAPHY & PHILOSOPHICAL SOURCES
+================================================================================
+
+The following classical texts and modern works inform the contemplative, Stoic, Buddhist, Taoist, and Existentialist themes explored throughout this book:
+
+- Marcus Aurelius. Meditations. Translated by Gregory Hays (Modern Library) and Maxwell Staniforth (Penguin Classics).
+- Epictetus. Discourses and Selected Writings & Enchiridion. Translated by Robert Dobbin (Penguin Classics).
+- Seneca, Lucius Annaeus. Letters from a Stoic (Epistulae Morales ad Lucilium) & On the Shortness of Life.
+- Laozi. Tao Te Ching. Classical Taoist foundational text on simplicity, natural order, and wu wei.
+- Zhuangzi. The Complete Works of Zhuangzi (Inner Chapters). Classical Taoist dialogues on freedom and stillness.
+- The Dhammapada. Classical Buddhist anthology of verses on mindfulness, attention, and peace.
+- Shantideva. The Way of the Bodhisattva (Bodhicharyavatara). Reflections on compassion (karuna) and equanimity.
+- Suzuki, Shunryu. Zen Mind, Beginner's Mind. Weatherhill, 1970.
+- Rilke, Rainer Maria. Letters to a Young Poet. Translated by M. D. Herter Norton. W. W. Norton & Company.
+- Frankl, Viktor E. Man's Search for Meaning. Beacon Press, 1959.
+
+================================================================================
+ABOUT THE AUTHOR
+================================================================================
+
+Walusimbi Leon is a software developer, self-publishing author, and the founder of SGSS. SGSS began as a self-help initiative for spiritual growth and has grown into a parent brand for Discord games, web and mobile apps, and entertainment media, including books, audiobooks, and songs.
+
+Walusimbi builds software that delivers engaging digital experiences to people around the world. He has self-published more than 10 books across multiple genres, including public domain works available for free reading and PDF download alongside his Amazon Kindle releases. He has also built and deployed more than 10 open-source web and mobile apps and games on GitHub.
+
+Walusimbi Leon
+Author · Developer · Founder, SGSS
+
+Amazon Author Page: amazon.com/author/walusimbileon
+GitHub: github.com/Walusimbi-Leon
+LinkedIn: linkedin.com/in/walusimbileon
+SGSS on LinkedIn: https://www.linkedin.com/company/sgss-org
+Join the community on Discord: discord.gg/sRdgEJmDwp
+
+================================================================================
+ALSO BY WALUSIMBI LEON
+================================================================================
+
+The Architect's Labyrinth
+https://www.amazon.com/dp/B0HRS67BV8
+
+The Life of Jeffrey Preston Bezos
+https://www.amazon.com/dp/B0HV516HSG
+
+================================================================================
+THANK YOU FOR READING
+================================================================================
+
+If you enjoyed this book, I'd be grateful if you left an honest review on Amazon. Even a sentence or two helps other readers find it, and I read every one.
+
+Want more? Find all my books on my Amazon Author Page, and follow me there to hear when new ones come out:
+https://amazon.com/author/walusimbileon
+
+Join the community. Talk about the book, share your thoughts, and hang out with other readers on Discord:
+https://discord.gg/sRdgEJmDwp
+
+Connect with me:
+GitHub: https://github.com/Walusimbi-Leon
+LinkedIn: https://linkedin.com/in/walusimbileon
+Instagram: https://www.instagram.com/walusimbi_leon
+
+— Walusimbi Leon
+

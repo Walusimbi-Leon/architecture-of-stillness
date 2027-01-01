@@ -18,8 +18,9 @@
   "targetWords": 2000,
   "parts": 8,
   "chapters": 33,
-  "totalWords": 53865,
+  "totalWords": 54978,
   "audiobookVoice": "af_heart",
   "audiobookSpeed": "0.85",
-  "audiobookBitrate": "128k"
+  "audiobookBitrate": "128k",
+  "license": "CC BY-ND 4.0"
 }
