@@ -33,7 +33,7 @@
 
 **The Architecture of Stillness** is a full-length, expanded philosophical meditation written by **Walusimbi Leon** under the **SGSS Literary Collection**. Blending Stoic, Buddhist, Taoist, Japanese contemplative, and Existentialist wisdom into serene modern prose across **8 parts, 33 chapters, a closing meditation, and an expanded 28-term glossary**, this edition brings together the complete book manuscript, high-resolution marketing and audiobook artwork, YouTube upload metadata, and an automated four-part **Kokoro TTS** (`af_heart`, speed `0.85`, `128k`) audiobook video workflow.
 
-It is licensed under **Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)** — free to read, copy, and redistribute with credit to the author and without modification.
+It is licensed under [**Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)**](LICENSE) — free to read, copy, and redistribute with credit to the author and without modification.
 
 > **Independent Philosophical Work Notice:** This is an independent philosophical work based on classical philosophical texts and original contemplative reflections. It is not affiliated with, sponsored by, authorized, or endorsed by any organization, estate, tradition, or person mentioned in it.
 
